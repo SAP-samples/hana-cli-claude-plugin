@@ -46,7 +46,7 @@ Or install manually by adding this to your project's `.mcp.json`:
 
 ## Prerequisites
 
-- **Node.js** 20.19.0 or later
+- **Node.js** 22.0.0 or later (Node.js 24 LTS recommended)
 - **SAP HANA** database (Cloud or on-premise) with connection credentials
 
 ## Database Connection
